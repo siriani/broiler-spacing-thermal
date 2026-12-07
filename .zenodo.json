@@ -19,5 +19,5 @@
     "precision livestock farming"
   ],
   "description": "Code, per-bird detections, camera calibration, data-logger records, weekly weights, manual validation and supplementary materials for the article on camera-measured spacing of broilers under cold, thermoneutral and heat treatments (Animals, MDPI; revised version after the first round of peer review).",
-  "version": "1.8"
+  "version": "1.8.1"
 }
