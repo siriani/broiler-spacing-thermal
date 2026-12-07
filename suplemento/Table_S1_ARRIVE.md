@@ -16,7 +16,7 @@
 | **Recommended set** | | |
 | 11 Abstract | Accurate summary | Abstract |
 | 12 Background | Scientific background, relevance | 1 |
-| 13 Objectives | Questions/hypotheses | 1: H1, H2; analysis not preregistered |
+| 13 Objectives | Questions/hypotheses | 1: objective and question; 2.6: H1, H2; analysis not preregistered |
 | 14 Ethical statement | Approving body, reference | 2.1 and Institutional Review Board Statement: CEUA/UNICAMP 6519-1/2024, certificate 230/2024 |
 | 15 Housing and husbandry | Housing, enrichment, conditions | 2.1: litter, area per bird, feeder and drinkers, photoperiod and light intensity, feed and water ad libitum, ventilation; 2.2: climate control |
 | 16 Animal care and monitoring | Welfare measures, humane endpoints, adverse events | 2.1: birds counted at every weekly weighing; L3 not weighed at 35 and 42 d to limit stress; mortality not formally recorded; daily inspection; humane endpoints (severe lameness, injury or disease) as in the approved protocol, none reached; at the end of the study the birds were donated to a poultry farm |

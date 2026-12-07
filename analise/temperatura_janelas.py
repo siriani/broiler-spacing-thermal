@@ -16,9 +16,9 @@ for (data,box),g in Q.groupby(["data","box"]):
     r=R[(R.box==box)&(R.t.dt.strftime("%Y-%m-%d")==data)].set_index("t")
     if r.empty: print("sem registro",data,box); continue
     idx=r.index.get_indexer(g.t.sort_values(),method="nearest"); rr=r.iloc[idx]
-    s=r.between_time("08:00","16:00")
+    s=r.between_time("08:00","16:00"); rw=r[(r.index>=g.t.min())&(r.index<=g.t.max())]   # extremos: só leituras dentro da janela
     out.append(dict(data=data,lote=g.lote.iloc[0],idade=g.idade.iloc[0],box=box,trat=g.trat.iloc[0],ini=g.t.min().strftime("%H:%M"),fim=g.t.max().strftime("%H:%M"),
-        T_janela=rr["T"].mean(),UR_janela=rr.UR.mean(),T_min=rr["T"].min(),T_max=rr["T"].max(),T_sessao=s["T"].mean(),UR_sessao=s.UR.mean()))
+        T_janela=rr["T"].mean(),UR_janela=rr.UR.mean(),T_min=rw["T"].min(),T_max=rw["T"].max(),T_sessao=s["T"].mean(),UR_sessao=s.UR.mean()))
 O=pd.DataFrame(out).sort_values(["idade","lote","trat"]); O.round(2).to_csv("analise/temperatura_janelas.csv",index=False)
 print(O.round(1).to_string(index=False))
 W=O.pivot_table(index=["idade","lote"],columns="trat",values="T_janela")

@@ -29,6 +29,10 @@ NND_BL,two-label ranking heat > TN (8 allocations),one-sided,0.50
 "NND_BL corrected for the 10-bird rule, treatment-specific bias (alternative scenario)","ranking, heat largest (H2)",one-sided,0.037
 "NND_BL corrected for the 10-bird rule, treatment-specific bias (alternative scenario)",mean difference cold − TN,one-sided,0.26
 "NND_BL corrected for the 10-bird rule, treatment-specific bias (alternative scenario)",mean difference heat − TN,one-sided,0.14
+NND / common length per date,"ranking, cold smallest (H1)",one-sided,0.037
+NND / common length per date,"ranking, heat largest (H2)",one-sided,0.037
+NND / common length per date,mean difference cold − TN,one-sided,0.19
+NND / common length per date,mean difference heat − TN,one-sided,0.30
 NND / weight-based length,"ranking, cold smallest (H1)",one-sided,0.037
 NND / weight-based length,"ranking, heat largest (H2)",one-sided,0.037
 NND / weight-based length,mean difference cold − TN,one-sided,0.16
