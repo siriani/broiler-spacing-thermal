@@ -1,6 +1,6 @@
 # Text S2. Within-compartment relation between hourly spacing and logged temperature
 
-On the three dates with at least 4 h of recording (8 d, L3; 20 and 40 d, L1), the hourly median NND_BL of each compartment was paired with the mean temperature of its own data logger in the same hour; both were centred on the compartment-date mean. Spearman ρ per compartment-date (n = 7–9 hours):
+On the three dates with at least 4 h of recording (8 d, L3; 20 and 40 d, L1), the hourly median NND_BL of each compartment was paired with the mean temperature of its own data logger in the same hour; both were centered on the compartment-date mean. Spearman ρ per compartment-date (n = 7–9 hours):
 
 | Date | Treatment | Temperature range (°C) | ρ, hours before 16:00 | ρ, all recorded hours |
 |---|---|---|---|---|
