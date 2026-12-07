@@ -19,4 +19,4 @@ for (a,l),g in J.groupby(["idade","lote"]):
     for k,v in mt.items(): r[f"{v} min–max (°C)"]=f"{g.loc[k,'T_min']:.1f}–{g.loc[k,'T_max']:.1f}"
     for k,v in mt.items(): r[f"{v} enthalpy (kJ/kg dry air)"]=round(g.loc[k,"h"],1)
     rows.append(r)
-pd.DataFrame(rows).to_csv("suplemento/Table_S3_temperature_ranges.csv",index=False); print("supplementary tables written")
+pd.DataFrame(rows).to_csv("analise/janelas_temperatura_resumo.csv",index=False); print("supplementary tables written")

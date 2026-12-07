@@ -1,0 +1,26 @@
+Contagem manual (verdadeira) por tipo de quadro:
+n_manual  9   10
+set             
+excluded   2  40
+retained   0  42
+
+Contagem automática × manual:
+n_manual         9   10
+set      n_auto        
+excluded 9        2  17
+         11       0  21
+         12       0   2
+retained 10       0  42
+
+Retidos com 10 aves de fato: 42/42
+NND_BL auto − manual (retidos): média +0.0016, mediana -0.0001, DP 0.0183, |erro| máx 0.0926; relativo médio +0.15%
+NND cm auto − manual (retidos): média -0.09 cm, DP 0.27, máx |1.24|
+Erro NND_BL por tratamento (média): {'calor': 0.0078, 'frio': -0.0024, 'termoneutro': -0.0004}
+Concordância (Lin/Pearson) NND_BL: r = 0.9971
+
+Pares ave manual–automática (centróide < 15 cm): 819; erro de centróide mediana 0.05 cm (P95 0.17); eixo maior auto/manual mediana 1.000
+Eixo maior auto/manual por câmera: {1: 1.0, 2: 1.0, 3: 1.0}
+
+Excluídos com 10 aves na anotação manual: 40/42
+NND_BL manual: excluído − retido, no mesmo compartimento-data (20 pares): média -0.0240, mediana -0.0271; negativo em 14/20
+Por tratamento: {'calor': {'mean': -0.0052, 'count': 6}, 'frio': {'mean': -0.0102, 'count': 7}, 'termoneutro': {'mean': -0.0539, 'count': 7}}

@@ -3,7 +3,6 @@ analise/*.csv
 analise/*.txt
 figuras/*.png
 figuras/*.pdf
-suplemento/
 video/
 run.log
 __pycache__/

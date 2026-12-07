@@ -1,0 +1,39 @@
+Outcome,Statistic,Direction,p (exact; 216 allocations unless stated)
+NND_BL,"ranking, cold smallest (H1)",one-sided,0.037
+NND_BL,"ranking, heat largest (H2)",one-sided,0.26
+NND_BL,mean difference cold − TN,one-sided,0.20
+NND_BL,mean difference heat − TN,one-sided,0.16
+NND (cm),mean difference cold − TN,one-sided,0.11
+NND (cm),mean difference heat − TN,one-sided,0.25
+Wall proximity (10 cm),mean difference cold − TN,two-sided,0.78
+Wall proximity (10 cm),mean difference heat − TN,two-sided,0.63
+Dispersion,mean difference cold − TN,two-sided,0.65
+Dispersion,mean difference heat − TN,two-sided,0.53
+Number of groups,mean difference cold − TN,two-sided,0.56
+Number of groups,mean difference heat − TN,two-sided,0.41
+Drinker zone (%),"ranking, heat largest",one-sided,0.037
+Drinker zone (%),mean difference heat − TN,one-sided,0.14
+Feeder zone (%),"ranking, heat largest",one-sided,0.70
+Feeder zone (%),mean difference heat − TN,one-sided,0.76
+"Drinker zone, area-normalized index","ranking, heat largest",one-sided,0.037
+"Drinker zone, area-normalized index",mean difference heat − TN,one-sided,0.15
+"Feeder zone, area-normalized index","ranking, heat largest",one-sided,0.70
+"Feeder zone, area-normalized index",mean difference heat − TN,one-sided,0.73
+NND_BL,two-label ranking cold < TN (8 allocations),one-sided,0.125
+NND_BL,two-label ranking heat > TN (8 allocations),one-sided,0.50
+"NND_BL corrected for the 10-bird rule, common bias","ranking, cold smallest (H1)",one-sided,0.037
+"NND_BL corrected for the 10-bird rule, common bias","ranking, heat largest (H2)",one-sided,0.26
+"NND_BL corrected for the 10-bird rule, common bias",mean difference cold − TN,one-sided,0.20
+"NND_BL corrected for the 10-bird rule, common bias",mean difference heat − TN,one-sided,0.17
+"NND_BL corrected for the 10-bird rule, treatment-specific bias (alternative scenario)","ranking, cold smallest (H1)",one-sided,0.037
+"NND_BL corrected for the 10-bird rule, treatment-specific bias (alternative scenario)","ranking, heat largest (H2)",one-sided,0.037
+"NND_BL corrected for the 10-bird rule, treatment-specific bias (alternative scenario)",mean difference cold − TN,one-sided,0.26
+"NND_BL corrected for the 10-bird rule, treatment-specific bias (alternative scenario)",mean difference heat − TN,one-sided,0.14
+NND / weight-based length,"ranking, cold smallest (H1)",one-sided,0.037
+NND / weight-based length,"ranking, heat largest (H2)",one-sided,0.037
+NND / weight-based length,mean difference cold − TN,one-sided,0.16
+NND / weight-based length,mean difference heat − TN,one-sided,0.26
+"Distortion-corrected NND / weight-based length (CAM1/CAM3; CAM2 uncorrected)","ranking, cold smallest (H1)",one-sided,0.037
+"Distortion-corrected NND / weight-based length (CAM1/CAM3; CAM2 uncorrected)","ranking, heat largest (H2)",one-sided,0.26
+"Distortion-corrected NND / weight-based length (CAM1/CAM3; CAM2 uncorrected)",mean difference cold − TN,one-sided,0.07
+"Distortion-corrected NND / weight-based length (CAM1/CAM3; CAM2 uncorrected)",mean difference heat − TN,one-sided,0.27

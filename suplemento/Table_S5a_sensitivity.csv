@@ -1,0 +1,43 @@
+Analysis,Batch,Cold,TN,Heat,Cold smallest (batches),Heat largest (batches),Mean ratio cold/TN,Mean ratio heat/TN
+Primary (exactly 10 detections),L1,0.967,0.979,1.064,3/3,2/3,0.954,1.060
+,L2,0.922,0.998,1.075,,,,
+,L3,1.078,1.128,1.125,,,,
+Frames with 9–11 detections,L1,0.956,0.974,1.058,3/3,3/3,0.951,1.061
+,L2,0.918,0.996,1.072,,,,
+,L3,1.068,1.117,1.125,,,,
+Window common to the three compartments,L1,0.963,0.979,1.064,3/3,2/3,0.955,1.060
+,L2,0.924,0.998,1.075,,,,
+,L3,1.084,1.128,1.128,,,,
+Frames before 16:00 only,L1,0.962,0.977,1.062,3/3,2/3,0.953,1.060
+,L2,0.922,0.998,1.075,,,,
+,L3,1.078,1.128,1.125,,,,
+NND divided by a common length per date,L1,0.960,0.979,1.026,3/3,3/3,0.941,1.052
+,L2,0.879,1.000,1.074,,,,
+,L3,1.076,1.097,1.105,,,,
+Distortion-corrected positions and local scale (CAM1/CAM3 corrected; CAM2 uncorrected),L1,0.951,0.973,1.064,3/3,2/3,0.951,1.057
+,L2,0.922,0.993,1.064,,,,
+,L3,1.070,1.128,1.118,,,,
+Frames with 8–12 detections,L1,0.956,0.974,1.057,3/3,3/3,0.951,1.061
+,L2,0.918,0.996,1.071,,,,
+,L3,1.068,1.117,1.127,,,,
+"Corrected for the 10-bird rule, common bias",L1,0.964,0.978,1.061,3/3,2/3,0.954,1.059
+,L2,0.918,0.993,1.070,,,,
+,L3,1.076,1.124,1.119,,,,
+"Corrected for the 10-bird rule, treatment-specific bias (alternative scenario)",L1,0.966,0.975,1.063,3/3,3/3,0.960,1.067
+,L2,0.920,0.987,1.074,,,,
+,L3,1.077,1.120,1.124,,,,
+NND divided by a weight-based length,L1,0.883,0.902,0.950,3/3,3/3,0.938,1.054
+,L2,0.815,0.918,0.980,,,,
+,L3,1.009,1.049,1.067,,,,
+"Weight-based length, distortion-corrected NND (CAM1/CAM3; CAM2 uncorrected)",L1,0.848,0.877,0.950,3/3,2/3,0.935,1.041
+,L2,0.815,0.891,0.927,,,,
+,L3,0.966,1.049,1.030,,,,
+Leave one date out: without 20 d (L1),,,,,3/3,2/3,0.943,1.049
+Leave one date out: without 40 d (L1),,,,,2/3,2/3,0.953,1.063
+Leave one date out: without 15 d (L2),,,,,3/3,2/3,0.969,1.064
+Leave one date out: without 29 d (L2),,,,,3/3,2/3,0.947,1.036
+Leave one date out: without 40 d (L2),,,,,3/3,2/3,0.956,1.066
+Leave one date out: without 8 d (L3),,,,,3/3,2/3,0.952,1.069
+Leave one date out: without 36 d (L3),,,,,3/3,3/3,0.956,1.072
+
+Notes: In L3 with the common window, heat and TN were tied to three decimals (1.128) and heat was counted as not largest. Ratios for 8–12 and 9–11 detections coincide to three decimals because frames with 8 or 12 detections were rare. Rows from 'Corrected for the 10-bird rule' to 'Weight-based length' were added after review (Sections 2.6 and 3.2; analise/revisao_r1.py).

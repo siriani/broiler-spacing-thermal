@@ -1,0 +1,102 @@
+# Text S4. Details of the analysis: exploratory pass, randomization tests, sensitivity analyses, manual check and random-placement simulation
+
+This text gives the details that Section 2.6 of the article summarizes; Section S4.7 gives further details of the methods and results. Section numbers, tables and figures without the prefix "S" refer to the main article.
+
+## S4.1. Outcomes of the exploratory pass
+
+The analysis was not preregistered. An exploratory pass on the same recordings, in centimeters and in body lengths, preceded the choice of body lengths as the primary scale. In that pass, cold had the smallest NND at all seven dates in centimeters and at five of seven in body lengths (six of seven after the CAM2 recalibration; Text S1). Body lengths were chosen for their scale properties (Section 2.5), although cold ranked smallest on fewer dates on that scale.
+
+The scale, the aggregation rules (mean over birds, median over frames, mean over dates) and the 10-bird rule were all fixed after that pass. The 10-bird rule came from the known group size. The grouping (1.5 body lengths), wall (10 cm) and drinker-zone (30 cm) thresholds were each set once; the drinker-zone radius was varied only after review (Section 2.5; Table S7). The drinker zone itself was added after the first analysis: the hypothesis that heat birds gather at the drinkers arose from watching the videos, and the one-sided test was specified in that direction, with the feeder as a control.
+
+The window common to the three compartments was also added after the first analysis, so it is reported as a sensitivity analysis and not as the main analysis. The version of NND_BL without lens correction was kept as the primary outcome because it was fixed before review.
+
+## S4.2. Randomization tests
+
+**Null hypotheses.** If temperature had no effect, the cold label would fall on the most tightly spaced compartment of a batch with probability 1/3. By chance, this happens in all three batches with probability 1/27 = 0.037, the smallest p-value the ranking test can produce, and in at least two batches with probability 7/27 = 0.26. Because all three labels are permuted (6³ = 216 equally likely allocations), these tests address the null hypothesis that no treatment affected NND_BL; they do not isolate the cold–TN contrast. We therefore also report two-label tests, which permute only the cold and TN (or heat and TN) labels within each batch (2³ = 8 allocations; smallest attainable p = 0.125).
+
+**Two statistics.** The ranking statistic asks whether cold compartments were consistently the most tightly spaced; the mean difference asks how much closer the birds were. They address different hypotheses, so a ranking p-value of 0.037 and a mean-difference p-value of 0.20 for the same outcome are not contradictory. The date-averaged difference is the test statistic. It weights batches by their number of recording dates (2, 3 and 2); averaged over batches instead of dates, the differences were −0.046 (cold − TN) and +0.053 (heat − TN) body lengths. For each compartment, the batch mean is the mean of its date medians, and dates were weighted equally regardless of recording length (1–8 h). The per-date ratio to TN (the cold or heat median divided by the TN median of the same date) is reported for description only.
+
+**Multiplicity.** Including the exploratory outcomes and the two two-label tests, 22 randomization tests are reported for the main and exploratory outcomes, besides those of the sensitivity analyses. Table S5b lists them, including the four tests of the area-normalized zone indices. With 216 allocations, no ranking test can survive correction for multiplicity: with two hypotheses, the Holm procedure requires the smaller p-value to be at most 0.025, which the ranking statistic (minimum 0.037) cannot reach. The tests are therefore read as descriptions of direction.
+
+**Why no randomization-based confidence interval is reported.** With three treatments, inverting the randomization test requires hypothesizing the cold and heat effects jointly. With three blocks, the resulting region depended on the test statistic and was uninformative: with the sum of squared differences from TN, it extended beyond the ±0.25 body lengths examined. We therefore report the batch-level treatment contrasts, to characterize between-batch variability without implying precise interval estimation.
+
+**Mixed model.** In Equation (3), y_bdc is the value of compartment c of batch b on date d, τ_t(b,c) the effect of the treatment assigned to compartment c in batch b, δ_d a fixed effect of recording date (categorical, seven levels, which absorbs age and batch), u_bc ~ N(0, σ²_u) a random intercept for compartment within batch and ε_bdc ~ N(0, σ²) the residual; the model was fitted to the 21 compartment-date values by restricted maximum likelihood. The linear mixed model was used only to estimate effect sizes. With nine compartments and a between-compartment variance small relative to the residual variance, its Wald confidence intervals are likely too narrow, and they were not used for inference.
+
+## S4.3. Sensitivity analyses (rows of Table 5)
+
+All sensitivity analyses repeat the batch-mean comparison of the main analysis: the compartment-date value is the median over frames, the batch mean is the mean of the compartment-date values, and the ranking of the three treatments is compared within each batch. Batch means are given in Table S5a.
+
+| Row of Table 5 | What was done | When it was added |
+|---|---|---|
+| Main analysis (exactly 10 detections) | Only frames with exactly ten detections; positions and axes without lens correction | Fixed after the exploratory pass |
+| Frames with 9–11 detections | Frames with nine, ten or eleven detections were included | First set |
+| Window common to the three compartments | Each date was restricted to the period in which all three compartments were recorded | First set (after the first analysis) |
+| Frames before 16:00 only | The 573 frames recorded after the end of the session (16:00) were excluded | First set |
+| NND divided by a common length per date | Each distance was divided by the median major axis of all birds of the three compartments on that date, instead of the bird's own axis | First set |
+| Distortion-corrected positions (CAM1, CAM3) | NND_BL was computed on distortion-corrected positions and local scale for CAM1 and CAM3; CAM2 uncorrected | After the main analysis |
+| Frames with 8–12 detections | All frames with 8–12 detections were included | After the main analysis |
+| Corrected for the 10-bird rule, common bias | Compartment-date values were corrected with the excluded − retained difference common to all treatments (Section S4.5) | After review |
+| Corrected for the 10-bird rule, treatment-specific bias | The same, with the difference of each treatment (alternative scenario; Section S4.5) | After review |
+| NND divided by a weight-based length | Each distance was divided by a reference length derived from body weight (Section S4.4); uncorrected distances | After review |
+| Weight-based length, distortion-corrected NND (CAM1, CAM3) | The same, with distortion-corrected distances for CAM1 and CAM3 | After review |
+| Leave one date out (7 analyses) | Each recording date was left out in turn | First set |
+
+**Results in words.** Cold had the smallest batch mean in all three batches in every sensitivity analysis except one leave-one-out analysis (without 40 d, L1); heat had the largest in two or three. Heat had the largest in two batches with the common window, before 16:00 and with distortion-corrected positions (CAM1 and CAM3 only; cold/TN 0.951, heat/TN 1.057), and in all three with 9–11 or 8–12 detections and with the common length. Across the main and sensitivity analyses, including those added after review, the mean per-date ratio to TN ranged from 0.935 to 0.960 in cold and from 1.041 to 1.067 in heat (0.943–0.969 and 1.036–1.072 when leaving out one date at a time). Leaving out one date at a time, cold remained smallest in all three batches except without 40 d (L1), and heat was largest in two or three batches. The size of the cold effect depended strongly on 15 d (L2), a 1-h recording within the first 2 h of the first session: without this date, the mean cold − TN difference was −0.031 body lengths (ratio 0.969).
+
+**Main analysis, by date.** Averaged over dates, NND_BL was 0.979 in cold, 1.030 in TN and 1.086 in heat; the per-date ratio to TN averaged 0.954 in cold (range 0.864–1.016) and 1.060 in heat (0.986–1.203). The fraction of birds within one body length of a neighbor, which restates the NND_BL result, averaged 0.71 in cold, 0.60 in TN and 0.53 in heat.
+
+**Common window.** Restricting each date to the window common to the three compartments confines the outcome to the period in which all three were recorded during the session. It gave the same rankings as the main analysis and almost the same ratios to TN (0.955 and 1.060, against 0.954 and 1.060).
+
+**Detection counts.** Including frames with 9–11 detections did not change the ranking and widened the cold–TN gap in L1; including all frames with 8–12 detections did not change it either. Frames with seven or fewer detections were never analyzed.
+
+**Clock-hour bins.** To limit the effect of unequal recording windows, NND_BL was also compared descriptively within the 32 clock-hour bins common to the three compartments. These bins are nested within dates and compartments and are not independent replicates. Cold had the smallest NND_BL in 25 of the 32 bins and heat the largest in 24. Video S2 shows the course of one day (8 d, L3) side by side for the heat and TN compartments; it illustrates a single compartment per treatment, where within-day changes are confounded with time of day.
+
+**Physical compartment.** Adjusting descriptively for the physical compartment (ordinary least squares on the 21 compartment-dates) gave cold −0.092 and heat +0.029 body lengths relative to TN, with compartment effects of +0.032 (C2) and +0.065 (C3) relative to C1. With treatment and compartment nearly collinear in 21 points, this fit is unstable; the raw deviation of each compartment from its date mean was only −0.003, −0.011 and +0.013 body lengths.
+
+**Camera geometry.** To show the effect of camera geometry, NND in centimeters was also summarized before lens correction, and wall proximity before the CAM2 recalibration (Section 4.3; Text S1). With distortion-corrected positions, compartment-date values of NND_BL changed by at most 0.019 body lengths (1.9%; median 0.008) in CAM1 and CAM3; CAM2 could not be corrected (Section 2.4).
+
+## S4.4. Reference lengths
+
+The primary outcome divides each distance by the bird's own major axis. Two other reference lengths were examined.
+
+**Common length per date.** NND was divided by the median major axis of all birds of the three compartments on that date. This removes between-treatment differences in body size and posture from the denominator.
+
+**Weight-based (allometric) length.** NND was divided by a reference length that does not depend on the mask: the cube root of the compartment's mean body weight, scaled to the overall median major axis. Body weight was interpolated log-linearly between weekly weighings; for L3 at 36 d, which was not weighed after 28 d, it was extrapolated with the mean 28–36 d growth of L1 and L2. Two caveats apply. First, this length is not measured in the image, so the ratio no longer cancels errors that scale distances and axes together. It was therefore computed with uncorrected and with distortion-corrected distances (CAM1 and CAM3), and only the latter avoids the lens-distortion artifact of the centimeter-based variables (Section 4.3); with uncorrected distances, the weight-based and the common-length ratios behave like NND in centimeters. Second, body weight was measured during the exposure period and may itself carry part of a treatment effect.
+
+**Results.** With the weight-based reference length, cold was smallest and heat largest in all three batches (cold − TN −0.061, p = 0.16; heat − TN +0.046, p = 0.26; ratios to TN 0.938 and 1.054). With distortion-corrected distances in the numerator, cold remained smallest in all three batches (−0.065, p = 0.07; ratio 0.935) and heat largest in two (+0.031, p = 0.27; ratio 1.041).
+
+**Performance of the reference lengths.** The reference lengths were compared by frame-to-frame variability, agreement between odd and even frames, and correlation with age. All performed alike: the frame-to-frame coefficient of variation was 0.114 with each, odd and even frames differed by at most 0.016–0.023 body lengths, and Spearman ρ with age ranged from −0.74 to −0.81.
+
+## S4.5. Manual check of the frames and correction for the 10-bird rule
+
+**Sampling.** A stratified random sample of 84 frames was drawn for manual annotation: two frames retained (exactly ten detections) and two excluded (other counts) from each of the 21 compartment-dates, so that every treatment, camera and age is represented. The sampled frames were at least 10 min apart (seed 2029).
+
+**Annotation.** The frames were pre-annotated with model v1. One expert (A.L.R.S.), blind to treatment, camera, age and retention status, then checked every bird in the Computer Vision Annotation Tool (CVAT) and corrected, redrew or deleted contours where needed. NND and NND_BL were recomputed from the corrected masks with the same geometry as the automatic measurement.
+
+**What the check covers.** The check addresses the detection and contour part of the measurement error. It does not address the physical accuracy of the camera mapping, because the corrected masks were mapped with the same homography. Of the 838 birds checked, 782 pre-annotated contours were accepted unchanged, so the check validates counts and bird identity more than contour shape, whose accuracy was assessed in the previous study (reference [38] of the article). In one of the 21 excluded − retained comparisons (heat at 15 d), both sampled excluded frames had nine visible birds, so 20 comparisons were available.
+
+**Results of the check.** All 42 retained frames contained exactly ten birds. NND_BL from the corrected masks differed from the automatic value by +0.002 body lengths on average (SD 0.018; maximum 0.093; Pearson r = 0.997), with mean differences of −0.002 in cold, 0.000 in TN and +0.008 in heat, well below the treatment differences. Of the 42 excluded frames, 40 contained ten birds that the model had merged, split or supplemented with a false detection. In excluded frames, NND_BL was on average 0.024 body lengths smaller than in retained frames of the same compartment-date (SE 0.022; smaller in 14 of 20 comparisons), which suggests that the 10-bird rule preferentially excludes frames with closer birds.
+
+**Correction for the 10-bird rule.** Each compartment-date value was corrected by adding (1 − retention) × the excluded − retained difference of the manual check. The difference common to all treatments was the main correction. Treatment-specific differences gave an alternative scenario. For that scenario, resampling the compartment-date comparisons (4000 bootstrap samples) gave ranges that reflect only the uncertainty of the correction, with the compartment-date values held fixed; they are not confidence intervals for the treatment differences. The correction shifts a median by a difference in means and assumes that the sampled excluded frames represent all excluded frames, so it is an approximation.
+
+**Results of the correction.** Correcting for the common difference changed compartment-date values by at most 0.009 body lengths and left the contrasts practically unchanged (cold − TN −0.050, heat − TN +0.055). The treatment-specific differences (−0.054 in TN, −0.010 in cold, −0.005 in heat) rest on six or seven comparisons each and cannot be distinguished from one another. Used as an alternative scenario, they changed values by up to 0.015 body lengths and gave cold − TN −0.044 and heat − TN +0.063 (bootstrap ranges of the correction −0.057 to −0.032 and +0.052 to +0.076; not confidence intervals for the differences). Both corrections are rows of Table 5 and Table S5a, and their tests are listed in Table S5b.
+
+**Expected direction of the selection bias.** Frames with exactly ten detections can still combine a false detection with a missed bird. Because missed detections occur mainly during close contact, their exclusion is expected to inflate NND_BL where retention was lowest (0.63–0.82: TN at 15 and 29 d, heat at 8 and 15 d, cold at 20 and 29 d; Table S2). Low TN retention would inflate TN and so widen the cold − TN contrast but narrow the heat − TN contrast. Low cold retention would narrow the cold − TN contrast, including at 20 d, the only date on which cold exceeded TN. Low heat retention would widen the heat − TN contrast. Heat at 40 d (L2) lost frames mainly through extra detections.
+
+## S4.6. Random-placement simulation
+
+As a coarse reference for aggregation, we placed ten points at random on each compartment floor (2000 simulations per compartment), with and without a minimum centroid separation of 0.6 body lengths (about the body width, using the mean body length across ages), ignoring walls, the feeder and the drinkers. Ten points placed at random have a mean nearest-neighbor distance of about 26 cm, and about 30.5 cm under the minimum-separation constraint. The observed means (23.9–26.5 cm) were below the 30.2–30.8 cm expected under that constraint and close to the 26.1–26.8 cm expected for unconstrained random points, consistent with the known tendency of broilers to aggregate.
+
+The simulation was repeated for each compartment-date (1000 simulations each) with the mean major axis of that compartment-date and with the floor under the feeder (radius 15 cm) and drinkers (radius 10 cm) excluded. The distance expected under the constraint was then 27.9–33.8 cm (0.98–1.89 body lengths), and the observed distance was below it on all 21 compartment-dates (observed/expected 0.63–0.97; mean 0.76 in cold, 0.82 in TN and 0.84 in heat).
+
+A minimum centroid separation does not guarantee that bird silhouettes do not overlap. The simulation is a descriptive reference, not a test, and this coarse comparison does not distinguish treatments.
+
+## S4.7. Additional details of the methods and results
+
+**Housing and thermal treatments.** The tube feeder had a plastic pan and the bell drinkers were plastic. The exhaust fan of each compartment ran on a fixed schedule outside the sessions and was off during sessions. L3 was not weighed at 35 and 42 d, to avoid adding stress. Between sessions, the split air conditioner ran continuously to keep thermoneutral conditions. The accuracy of the data logger (±0.5 °C) is specified by the manufacturer between −20 and 40 °C. Each analyzed video frame was matched to the logger reading closest in time in its compartment. At 15 d (L2), the only recording was 1 h long and fell within the first 2 h of the first session; mean temperatures already differed in the planned direction then. Weekly group weights provide only a limited check on thermal load.
+
+**Recording.** The camera lens was about 202 cm above the litter (2.12 m above the floor), and each camera covered the whole floor, including the feeder and the drinkers.
+
+**Segmentation model.** Model v1 is a YOLO26m-seg network (Ultralytics; about 23.5 million parameters, pretrained on COCO, one class) trained at an image size of 1024 for up to 150 epochs, keeping the weights of the best validation epoch. The 1,299 manually annotated training frames came from four videos of this experiment (20 d in L1, two videos; 29 d in L2; CAM2 at 36 d in L3). Inference used an image size of 1024 and a confidence threshold of 0.25. The intersection over union (IoU) between predicted and reference masks equals 1 for perfect overlap.
+
+**Variables.** The value of a compartment-date is the median of NND_BL,f over its analyzed frames, and the value of a treatment in a batch (the experimental unit) is the mean of its compartment-date values. Zone occupancy was computed over all frames with exactly ten detections. Because the drinkers hung above the litter, parallax may displace the marked drinker centers by a few centimeters near the image edges. The major axis of the mask is a posture-dependent proxy of body length, not a skeletal measure.
