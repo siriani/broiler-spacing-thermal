@@ -76,4 +76,7 @@ for cam in (1,2,3):
     r0=sim(0); r1=sim(axm*0.6)
     P(f"   CAM{cam} {Lc}×{Ac} cm: aleatório {r0:.1f} cm; com exclusão de 0,6 comprimento ({axm*0.6:.1f} cm) {r1:.1f} cm; observado (média das datas) {obsn:.1f} cm")
 G=T10.groupby(["data","trat"]).nnd.median().groupby("trat").mean(); P("   observado por tratamento (cm):",G.round(1).to_dict())
+Q=F[F.n==10].groupby(["lote","data","box","trat"])[["nnd_bl","nnd_bl_corr"]].median(); Q["dif"]=Q.nnd_bl_corr-Q.nnd_bl; Q["rel"]=Q.dif/Q.nnd_bl
+Qc=Q[Q.index.get_level_values("box")!=2]
+P(f"(f) R3.3: mudança da NND_BL por compartimento-data com a correção de lente (CAM1/CAM3, n={len(Qc)}): |dif| máx {Qc.dif.abs().max():.4f} BL ({Qc.rel.abs().max()*100:.1f}%), mediana {Qc.dif.abs().median():.4f} BL; dif média por tratamento {Qc.dif.groupby('trat').mean().round(4).to_dict()}")
 open("analise/checagens_r11.txt","w").write("\n".join(out)); print("\n".join(out))
